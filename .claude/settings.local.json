@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x ./scripts/sync-skill-content.sh)",
+      "Bash(./scripts/sync-skill-content.sh --force)"
+    ]
+  }
+}

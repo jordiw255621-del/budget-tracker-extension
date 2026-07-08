@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "static-server",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8934", "--directory", "budget-tracker-extension"],
+      "port": 8934
+    },
+    {
+      "name": "studymate-static-server",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8935", "--directory", "studymate-ai-extension"],
+      "port": 8935
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Budget & Finance Tracker",
+  "version": "1.0.0",
+  "description": "Track spending against budget templates and view everything in your chosen currency — all stored locally on your device.",
+  "permissions": ["storage", "alarms", "tabs"],
+  "host_permissions": [
+    "https://api.exchangerate.host/*",
+    "https://api.frankfurter.app/*"
+  ],
+  "background": {
+    "service_worker": "background/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
